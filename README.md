@@ -1,0 +1,1 @@
+# Awesome-Thermal-NeRF-and-3DGS-methods
