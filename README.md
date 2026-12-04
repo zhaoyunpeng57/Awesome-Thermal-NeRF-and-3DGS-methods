@@ -333,7 +333,7 @@ The following list summarizes publicly available datasets used in the literature
 ---
 
 <p align="center">
-  <img src="./assets/Fig_4.jpg" width="100%">
+  <img src="./asssts/Fig_4.jpg" width="100%">
 </p>
 
 ### Dataset Abbreviations
@@ -368,10 +368,8 @@ Despite the rapid progress of infrared neural rendering, several fundamental cha
 The major challenges and future research directions considered in our survey are summarized below.
 
 <p align="center">
-  <img src="./assets/Fig_7.jpg" width="100%">
+  <img src="./asssts/Fig_7.jpg" width="100%">
 </p>
-
-> Replace `./assets/challenges_future.png` with the actual path of the figure in this repository.
 
 ---
 
