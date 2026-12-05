@@ -157,7 +157,6 @@ Thermal SLAM methods use thermal observations as a primary or essential cue for 
 | [LIT-GS](https://doi.org/10.1109/IROS61738.2026.11776402) | 2026 | IROS | 3DGS | TIR + LiDAR + IMU | Mapping | LiDAR plane constraints | — |
 | [PI-EAT-SLAM](https://doi.org/10.1109/IROS61738.2026.11777204) | 2026 | IROS | 3DGS | TIR + Depth | SLAM | Physics-informed edge-aware tracking | [GitHub](https://github.com/pi-eat-slam/PI-EAT-SLAM) |
 | [Thermal-Guided Semantic SLAM](https://doi.org/10.1007/978-981-92-3538-4_6) | 2026 | CCIS | 3DGS | TIR + RGB-D + Semantic | Semantic SLAM | Thermal-guided semantic mapping in degraded scenes | — |
-| [RTGS](https://arxiv.org/abs/2510.06644) | 2025 | MICRO | 3DGS | RGB / RGB-D | Real-time 3DGS-SLAM | Algorithm--hardware co-design with multi-level redundancy reduction | [GitHub](https://github.com/UMN-ZhaoLab/RTGS) |
 
 ---
 
